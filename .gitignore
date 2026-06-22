@@ -1,0 +1,7 @@
+# Cinnamon settings generadas por instancia (no versionar)
+*.json.bak
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db

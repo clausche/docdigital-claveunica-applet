@@ -1,0 +1,22 @@
+{
+    "url": {
+        "type": "entry",
+        "default": "https://doc.digital.gob.cl",
+        "description": "URL a abrir al hacer clic"
+    },
+    "label": {
+        "type": "entry",
+        "default": "DocDigital",
+        "description": "Texto que se muestra en el panel"
+    },
+    "tooltip": {
+        "type": "entry",
+        "default": "Iniciar sesion con ClaveUnica en DocDigital",
+        "description": "Texto de la informacion sobre herramienta (tooltip)"
+    },
+    "icon": {
+        "type": "entry",
+        "default": "dialog-password",
+        "description": "Nombre del icono simbolico (ej: dialog-password, web-browser, application-certificate, emblem-system)"
+    }
+}

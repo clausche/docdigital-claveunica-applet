@@ -1,0 +1,7 @@
+{
+    "uuid": "docdigital@ditur",
+    "name": "Lanzador de URL (DocDigital / ClaveUnica)",
+    "description": "Boton de panel que abre una URL configurable en el navegador. Pensado para acceso rapido a portales como DocDigital con ClaveUnica.",
+    "version": "1.1",
+    "max-instances": "10"
+}
